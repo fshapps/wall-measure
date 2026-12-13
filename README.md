@@ -27,3 +27,6 @@ Install on an ARCore-compatible Android device:
 ```bash
 adb install app/build/outputs/apk/debug/app-debug.apk
 ```
+
+## License
+This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
