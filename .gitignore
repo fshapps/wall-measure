@@ -1,0 +1,16 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local configuration & IDE files
+local.properties
+.idea/
+*.iml
+.DS_Store
+*.log
